@@ -373,7 +373,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [AdGuard Family Plan](https://adguard.com/) | Ad blocker & privacy protection | 💸 **91% OFF** lifetime $14.97 (reg $169.99) | ✅ |
 | [pCloud](https://www.pcloud.com/) | E2E encrypted cloud storage (Swiss) | 💸 **Up to 62% OFF** Lifetime plans | ✅ |
 | [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | Standalone Go vulnerability scanner with REST API & MCP integration | **40% OFF** first year — code `BLACKFRIDAY26` (through Dec 3) | ✅ |
-| [AdverseMonitor](https://adversemonitor.com/black-friday) | Threat intelligence platform for MSSPs | **40–60% OFF** first year of yearly plans, auto-applied (through Nov 30) | ✅ |
+| [AdverseMonitor](https://adversemonitor.com/black-friday) | Threat intelligence platform for MSSPs | **40–60% OFF** first year of yearly plans, auto-applied for new subscribers (through Jan 1, 2027 UTC) | ✅ |
 | [DeleteMe](https://joindeleteme.com/) | Data broker removal & privacy service | **20% OFF** — code `BFCM2026` (through Nov 30) | ✅ |
 | [Incogni](https://incogni.com/) | Data broker removal service | 💸 **58% OFF** annual — code `BFCM26` (through Dec 4) | ✅ |
 | [SetLatch](https://setlatch.com/) | GDPR/CCPA privacy request management for web agencies | **30% OFF** first year — code `CYBER-AGENCY` (5 sites) or `CYBER-SITE` (1 site) (Nov 27 – Dec 4) | ✅ |
